@@ -1,0 +1,53 @@
+Got it 👍
+Here’s a clean, detailed **prompt** you can paste into **Replit AI** to generate your website:
+
+---
+
+**Prompt for Replit AI:**
+
+I want to create a website for farmers to help them find buyers for their crops. Please build a simple, clean, mobile-friendly website with the following requirements:
+
+1. **Homepage (Crop List):**
+
+   * Show a grid of crops with their photos and names.
+   * Crops to include: Arecanut (Orcanade), Ginger, Corn, Rice, Coconut, Sugarcane, Banana, Pepper, Cocoa, Green Cardamom, Pineapple.
+   * Each crop card should be clickable, leading to a page showing buyers for that crop.
+
+2. **Buyer Details Page:**
+
+   * When I click a crop, it should open a page listing all available buyers for that crop.
+   * For each buyer, show:
+
+     * Name
+     * Place
+     * Phone Number
+     * Email
+   * Display buyers in a simple, clean table or card format.
+
+3. **Kannada Support:**
+
+   * The website must have both **English and Kannada versions**.
+   * Add a toggle (button or dropdown) so users can switch between English and Kannada easily.
+   * Crop names and labels should be translated into Kannada when Kannada is selected.
+
+4. **Buyer Data Management:**
+
+   * I should be able to add new buyer details directly in the code (for example, in a JSON file or a list/array).
+   * The site should dynamically display the buyers from that list.
+
+5. **Style & Design:**
+
+   * Use a simple, modern design with cards and a responsive layout (works on both mobile and desktop).
+   * Use clear fonts and crop images.
+   * Keep the design lightweight and fast.
+
+6. **Technical Requirements:**
+
+   * Use HTML, CSS, and JavaScript (or React if needed).
+   * Make sure the Kannada text displays correctly (UTF-8).
+
+---
+
+👉 If you want, I can also write the **sample JSON data structure** for buyers so you can just edit it in the code.
+
+Would you like me to also give you the **exact JSON format** for buyer details that you can add/edit?

@@ -1,5 +1,5 @@
 import { sql } from "drizzle-orm";
-import { pgTable, text, varchar, json } from "drizzle-orm/pg-core";
+import { pgTable, text, varchar, json, decimal, integer } from "drizzle-orm/pg-core";
 import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
@@ -23,6 +23,15 @@ export const buyers = pgTable("buyers", {
   phone: text("phone").notNull(),
   email: text("email").notNull(),
   cropId: varchar("crop_id").notNull(),
+  // Pricing information
+  priceMin: decimal("price_min", { precision: 10, scale: 2 }),
+  priceMax: decimal("price_max", { precision: 10, scale: 2 }),
+  priceUnit: json("price_unit").$type<{english: string, kannada: string}>(),
+  currency: text("currency").default("INR"),
+  // Quantity requirements
+  quantityMin: integer("quantity_min"),
+  quantityMax: integer("quantity_max"),
+  quantityUnit: json("quantity_unit").$type<{english: string, kannada: string}>(),
 });
 
 export const insertUserSchema = createInsertSchema(users).pick({

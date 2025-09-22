@@ -106,7 +106,14 @@ export class MemStorage implements IStorage {
         place: { english: "Mangalore", kannada: "ಮಂಗಳೂರು" },
         phone: "+91 98765 43210",
         email: "buyers@karnatakaspices.com",
-        cropId: "arecanut"
+        cropId: "arecanut",
+        priceMin: "180",
+        priceMax: "220",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 100,
+        quantityMax: 5000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       {
         id: randomUUID(),
@@ -114,7 +121,14 @@ export class MemStorage implements IStorage {
         place: { english: "Shimoga", kannada: "ಶಿವಮೊಗ್ಗ" },
         phone: "+91 99876 54321",
         email: "contact@southindiatraders.com",
-        cropId: "arecanut"
+        cropId: "arecanut",
+        priceMin: "190",
+        priceMax: "240",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 500,
+        quantityMax: 10000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       // Ginger buyers
       {
@@ -123,7 +137,14 @@ export class MemStorage implements IStorage {
         place: { english: "Kochi", kannada: "ಕೊಚ್ಚಿ" },
         phone: "+91 97654 32109",
         email: "export@keralaginger.com",
-        cropId: "ginger"
+        cropId: "ginger",
+        priceMin: "120",
+        priceMax: "160",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 50,
+        quantityMax: 2000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       {
         id: randomUUID(),
@@ -131,7 +152,14 @@ export class MemStorage implements IStorage {
         place: { english: "Coorg", kannada: "ಕೊಡಗು" },
         phone: "+91 98765 43211",
         email: "info@freshproduce.co.in",
-        cropId: "ginger"
+        cropId: "ginger",
+        priceMin: "110",
+        priceMax: "150",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 25,
+        quantityMax: 1500,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       // Corn buyers
       {
@@ -140,7 +168,14 @@ export class MemStorage implements IStorage {
         place: { english: "Bellary", kannada: "ಬಳ್ಳಾರಿ" },
         phone: "+91 96543 21098",
         email: "orders@maizeprocessing.com",
-        cropId: "corn"
+        cropId: "corn",
+        priceMin: "18",
+        priceMax: "25",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 1000,
+        quantityMax: 50000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       {
         id: randomUUID(),
@@ -148,7 +183,14 @@ export class MemStorage implements IStorage {
         place: { english: "Raichur", kannada: "ರಾಯಚೂರು" },
         phone: "+91 95432 10987",
         email: "buy@goldengrain.co.in",
-        cropId: "corn"
+        cropId: "corn",
+        priceMin: "20",
+        priceMax: "28",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 500,
+        quantityMax: 25000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       // Rice buyers
       {
@@ -157,7 +199,14 @@ export class MemStorage implements IStorage {
         place: { english: "Mysore", kannada: "ಮೈಸೂರು" },
         phone: "+91 94321 09876",
         email: "purchase@karnatakarice.com",
-        cropId: "rice"
+        cropId: "rice",
+        priceMin: "35",
+        priceMax: "45",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 1000,
+        quantityMax: 100000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       {
         id: randomUUID(),
@@ -165,7 +214,14 @@ export class MemStorage implements IStorage {
         place: { english: "Hassan", kannada: "ಹಾಸನ" },
         phone: "+91 93210 98765",
         email: "quality@premiumgrain.in",
-        cropId: "rice"
+        cropId: "rice",
+        priceMin: "40",
+        priceMax: "50",
+        priceUnit: { english: "per kg", kannada: "ಪ್ರತಿ ಕೆಜಿ" },
+        currency: "INR",
+        quantityMin: 500,
+        quantityMax: 75000,
+        quantityUnit: { english: "kg", kannada: "ಕೆಜಿ" }
       },
       // Coconut buyers
       {
@@ -174,7 +230,14 @@ export class MemStorage implements IStorage {
         place: { english: "Udupi", kannada: "ಉಡುಪಿ" },
         phone: "+91 92109 87654",
         email: "business@coastalcoconut.com",
-        cropId: "coconut"
+        cropId: "coconut",
+        priceMin: "12",
+        priceMax: "18",
+        priceUnit: { english: "per piece", kannada: "ಪ್ರತಿ ತೆಂಗಿನಕಾಯಿ" },
+        currency: "INR",
+        quantityMin: 500,
+        quantityMax: 20000,
+        quantityUnit: { english: "pieces", kannada: "ತೆಂಗಿನಕಾಯಿಗಳು" }
       },
       {
         id: randomUUID(),
@@ -182,7 +245,14 @@ export class MemStorage implements IStorage {
         place: { english: "Tumkur", kannada: "ತುಮಕೂರು" },
         phone: "+91 91098 76543",
         email: "hub@coconutprocessing.co.in",
-        cropId: "coconut"
+        cropId: "coconut",
+        priceMin: "15",
+        priceMax: "20",
+        priceUnit: { english: "per piece", kannada: "ಪ್ರತಿ ತೆಂಗಿನಕಾಯಿ" },
+        currency: "INR",
+        quantityMin: 1000,
+        quantityMax: 50000,
+        quantityUnit: { english: "pieces", kannada: "ತೆಂಗಿನಕಾಯಿಗಳು" }
       },
       // Sugarcane buyers
       {
@@ -191,7 +261,14 @@ export class MemStorage implements IStorage {
         place: { english: "Mandya", kannada: "ಮಂಡ್ಯ" },
         phone: "+91 90987 65432",
         email: "procurement@karnatakasugar.com",
-        cropId: "sugarcane"
+        cropId: "sugarcane",
+        priceMin: "2800",
+        priceMax: "3200",
+        priceUnit: { english: "per ton", kannada: "ಪ್ರತಿ ಟನ್" },
+        currency: "INR",
+        quantityMin: 10,
+        quantityMax: 500,
+        quantityUnit: { english: "tons", kannada: "ಟನ್ಗಳು" }
       },
       {
         id: randomUUID(),
@@ -199,7 +276,14 @@ export class MemStorage implements IStorage {
         place: { english: "Bagalkot", kannada: "ಬಾಗಲಕೋಟೆ" },
         phone: "+91 89876 54321",
         email: "buy@sweetcane.in",
-        cropId: "sugarcane"
+        cropId: "sugarcane",
+        priceMin: "2700",
+        priceMax: "3100",
+        priceUnit: { english: "per ton", kannada: "ಪ್ರತಿ ಟನ್" },
+        currency: "INR",
+        quantityMin: 5,
+        quantityMax: 300,
+        quantityUnit: { english: "tons", kannada: "ಟನ್ಗಳು" }
       },
       // Banana buyers
       {
@@ -208,7 +292,14 @@ export class MemStorage implements IStorage {
         place: { english: "Bangalore", kannada: "ಬೆಂಗಳೂರು" },
         phone: "+91 88765 43210",
         email: "export@bananaexport.co.in",
-        cropId: "banana"
+        cropId: "banana",
+        priceMin: "25",
+        priceMax: "35",
+        priceUnit: { english: "per dozen", kannada: "ಪ್ರತಿ ಡಜನ್" },
+        currency: "INR",
+        quantityMin: 100,
+        quantityMax: 5000,
+        quantityUnit: { english: "dozens", kannada: "ಡಜನ್ಗಳು" }
       },
       {
         id: randomUUID(),
@@ -216,7 +307,14 @@ export class MemStorage implements IStorage {
         place: { english: "Chickballapur", kannada: "ಚಿಕ್ಕಬಳ್ಳಾಪುರ" },
         phone: "+91 87654 32109",
         email: "trade@freshfruit.com",
-        cropId: "banana"
+        cropId: "banana",
+        priceMin: "20",
+        priceMax: "30",
+        priceUnit: { english: "per dozen", kannada: "ಪ್ರತಿ ಡಜನ್" },
+        currency: "INR",
+        quantityMin: 50,
+        quantityMax: 3000,
+        quantityUnit: { english: "dozens", kannada: "ಡಜನ್ಗಳು" }
       },
       // Pepper buyers
       {
